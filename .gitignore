@@ -1,0 +1,4 @@
+# 里面有局域网访问码，别提交
+bambu_bridge.json
+__pycache__/
+.DS_Store
