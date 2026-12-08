@@ -542,7 +542,7 @@ def run_mock(store):
             start = time.time()
         msg = {"print": {
             "gcode_state": "RUNNING" if running else "FINISH",
-            "subtask_name": "手机支架_v3",
+            "subtask_name": "phone_stand_v3",
             "mc_percent": pct,
             "mc_remaining_time": max(0, int(total_min - el)),
             "layer_num": min(total_layers, int(total_layers * pct / 100) + (1 if running else 0)),
