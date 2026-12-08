@@ -84,7 +84,7 @@ python3 bambu_bridge.py --host 192.168.1.50 --serial 01P00A123456789 --code 1234
 - 先试保持云端模式（继续用 Bambu Handy），用打印机 IP + 局域网访问码连；ha-bambulab 的局域网连接就是这样用的。
 - 连不上时到打印机「设置 → 局域网模式」打开 LAN Only：官方 wiki 对 H 系列 / P2S / X 系列用访问码连接的说明里，第一步就是打开它（[Enable LAN Mode](https://wiki.bambulab.com/en/knowledge-sharing/enable-lan-mode)）。代价是 Bambu Handy 远程看不了。
 - 不需要开「开发者模式」——那是给要**控制**打印机的软件用的。
-- 如果一直连不上：确认访问码（打印机重启或切换局域网模式后可能会变）、电脑和打印机在同一网段。
+- 如果一直连不上：对照打印机屏幕上的访问码和 IP 重新填一遍（删掉旁边的 bambu_bridge.json 再双击就会重新询问），并确认电脑和打印机在同一网段。
 
 ## 数据从哪来、准不准
 
